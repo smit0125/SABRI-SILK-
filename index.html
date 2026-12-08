@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>SABRI SILK — NFC Digital Visiting Card</title>
   <meta id="theme-color-meta" name="theme-color" content="#FFFFFF" />
-  <link rel="apple-touch-icon" href="./logo.png" />
+  <link rel="apple-touch-icon" href="./sabri.png" />
 
   <!-- Optimized Non-Blocking Google Font: Inter (trimmed to 3 essential weights for ~40% less font data) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -217,7 +217,7 @@
 
     <!-- =====================================================================
          SECTION 1: BRAND HERO
-         Centered white squircle logo emblem (./logo.png), bold SABRI SILK,
+         Centered white squircle logo emblem (./sabri.png), bold SABRI SILK,
          glass specialty pill, and Swipe down to Contact button.
     ===================================================================== -->
     <section
@@ -249,7 +249,7 @@
           >
             <img
               id="brandLogo"
-              src="./logo.png"
+              src="./sabri.png"
               alt="Sabri Silk Logo"
               width="92"
               height="92"
@@ -749,7 +749,7 @@
     /* =========================================================================
        1. CENTRALIZED CONFIGURATION — SABRI SILK
        Edit ONLY this object to update contacts, address, or map links.
-       - Upload your square logo image beside index.html on GitHub as: logo.png
+       - Upload your square logo image beside index.html on GitHub as: sabri.png
        - When hosted on GitHub Pages, pageUrl automatically uses the live URL
          unless you set a fixed custom URL below.
     ========================================================================= */
@@ -764,8 +764,8 @@
         "Ready 44/24 Nylon Yarn"
       ],
       pageUrl: LIVE_PAGE_URL,
-      logoPath: "./logo.png",
-      // White-shifted soft pastel palette (auto-blends with ./logo.png colors when loaded)
+      logoPath: "./sabri.png",
+      // White-shifted soft pastel palette (auto-blends with ./sabri.png colors when loaded)
       logoColors: [
         "#F3A6CE",
         "#C8A8F5",
@@ -1528,7 +1528,7 @@
 
     /* =========================================================================
        6. LIVE TOUCH-REACTIVE LOGO-COLOR FLUID + 32 RANDOM 360° YARN THREADS
-       - Strictly uses ONLY the logo colors (auto-extracted from ./logo.png).
+       - Strictly uses ONLY the logo colors (auto-extracted from ./sabri.png).
        - Passive window pointerdown/pointermove listeners (never blocks UI).
        - 32 bezier threads at random 360° angles, low atmospheric opacity (0.06–0.18),
          with smooth overdamped drift & fluid deflection (zero elastic snap/bounce).
@@ -2020,8 +2020,8 @@
 
     /* =========================================================================
        7. SECTION 1: HERO BRANDING, SPECIALTY PILLS & CLEAN REAL LOGO LOADER
-       Loads ./logo.png directly with zero extra 404 retry requests; displays
-       a clean gradient SS monogram fallback if logo.png is not uploaded yet.
+       Loads ./sabri.png directly with zero extra 404 retry requests; displays
+       a clean gradient SS monogram fallback if sabri.png is not uploaded yet.
     ========================================================================= */
     function initHeroSection() {
       const brandNameEl = document.getElementById('hero-brand-name');
@@ -2996,7 +2996,7 @@
 
     /* =========================================================================
        12. HIGH-RESOLUTION "SAVE CARD TO GALLERY" PNG GENERATOR (1600 x 960)
-       - Left Column (~62%): Crisp white logo squircle (./logo.png or gradient SS),
+       - Left Column (~62%): Crisp white logo squircle (./sabri.png or gradient SS),
          SABRI SILK directly below, yarn specialty line, spectrum divider,
          and both contacts with names, roles, and numbers.
        - Right Column (~38%): Vertically centered crisp white QR plate encoding
@@ -3233,7 +3233,7 @@
         ctx.stroke();
         ctx.restore();
 
-        // Draw real ./logo.png if cleanly loaded, else crisp gradient SS emblem
+        // Draw real ./sabri.png if cleanly loaded, else crisp gradient SS emblem
         const brandLogoEl = document.getElementById('brandLogo');
         if (canDrawLogoSafely(brandLogoEl)) {
           const pad = 16;
